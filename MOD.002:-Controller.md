@@ -1,1 +1,1 @@
-[Link to MOD.001: Graphical User Interface (GUI)](https://github.com/H4CK3R-01/TINF20C_ModellingWizard_Devices/tree/main/PROJECT/MODs/MOD.002%20Controller)
+[Link to MOD.002: Controller](https://github.com/H4CK3R-01/TINF20C_ModellingWizard_Devices/tree/main/PROJECT/MODs/MOD.002%20Controller)
