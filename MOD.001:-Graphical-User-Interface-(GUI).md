@@ -1,1 +1,1 @@
-[Link to MOD.001: Graphical User Interface (GUI)](https://github.com/H4CK3R-01/TINF20C_ModellingWizard_Devices/tree/main/PROJECT/MODs/MOD.001%20Graphical%20User%20Interface%20(GUI))
+[Link to MOD.001: Graphical User Interface (GUI)](https://github.com/H4CK3R-01/TINF20C_ModellingWizard_Devices/blob/main/PROJECT/MODs/MOD.001%20Graphical%20User%20Interface%20(GUI)/TINF20C_MOD.001GraphicalUserInterface(GUI)_Team_1_v1.0.pdf)
