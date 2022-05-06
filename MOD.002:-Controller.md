@@ -1,1 +1,1 @@
-[Link to MOD.002: Controller](https://github.com/H4CK3R-01/TINF20C_ModellingWizard_Devices/tree/main/PROJECT/MODs/MOD.002%20Controller)
+[Link to MOD.002: Controller](https://github.com/H4CK3R-01/TINF20C_ModellingWizard_Devices/blob/main/PROJECT/MODs/MOD.002%20Controller/TINF20C_MOD.002Controller_Team_1_v1.0.pdf)
